@@ -97,6 +97,14 @@ node_status(node='venus')
 container_config(node='venus', vmid=1003)
 ```
 
+## Try it online
+
+[![devhandbook-proxmox-mcp MCP server](https://glama.ai/mcp/servers/Bryanmoon19/devhandbook-proxmox-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Bryanmoon19/devhandbook-proxmox-mcp)
+
+Browse the server's tools and check its quality score on its
+[Glama MCP server listing](https://glama.ai/mcp/servers/Bryanmoon19/devhandbook-proxmox-mcp),
+or test it online using the [MCP Inspector](https://glama.ai/mcp/inspector).
+
 ## Security notes
 
 - **Token, not password.** The server authenticates with a scoped API token,
